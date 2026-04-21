@@ -1,0 +1,7 @@
+interface:
+  display_name: "Stock Analysis"
+  short_description: "Structured equity research and risk review"
+  brand_color: "#1F7A5A"
+  default_prompt: "Use $stock-analysis to analyze this company with a structured investment memo."
+policy:
+  allow_implicit_invocation: true
